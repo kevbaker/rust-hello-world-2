@@ -1,0 +1,6 @@
+name: "MyTemplate"
+description: "Test template"
+variables:
+  name:
+    description: "Name of the project"
+    required: true
